@@ -199,11 +199,10 @@ If you're using **Google Colab**, most libraries are pre-installed for the noteb
 
 ##  Author
 
-**Sidharth Kumar Reddy**  
+**Saryu A. Reddy**  
 Hyderabad, India  
-sidkr725@gmail.com  
-[GitHub](https://github.com/SidIos25)
-
+saryureddy96@gmail.com  
+[GitHub](https://github.com/saryureddy96-png)
 ---
 
 ## License
